@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.1](https://github.com/phatnguyen-v1/botw-progress/compare/v1.0.0...v1.0.1) (2026-12-15)
+
+### Bug Fixes
+
+* phone view uses the local network address while a VPN is on ([3177496](https://github.com/phatnguyen-v1/botw-progress/commit/3177496f445b2c95e843a8ae84f3c20eb881602b)), closes [#13](https://github.com/phatnguyen-v1/botw-progress/issues/13)
+
 ## [1.0.0](https://github.com/phatnguyen-v1/botw-progress/compare/v0.4.1...v1.0.0) (2026-12-14)
 
 ### ⚠ BREAKING CHANGES
